@@ -1,0 +1,7 @@
+# SEW KRAFTY - robots.txt
+# Replace https://www.sewkrafty.com/ with your real domain before publishing.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.sewkrafty.com/sitemap.xml
